@@ -1,0 +1,52 @@
+# ===========================================
+# 社区AI网格助手 - Git 忽略规则
+# 设计决策：覆盖面来自方案C（最全面的.gitignore）
+# ===========================================
+
+# --- 配置文件（含 API Key，绝不上传）---
+config.json
+
+# --- Python 编译缓存 ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Python 虚拟环境 ---
+venv/
+env/
+.venv/
+
+# --- Python 打包/分发产物 ---
+dist/
+build/
+*.egg-info/
+*.egg
+
+# --- 数据库文件 ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- 环境变量文件 ---
+.env
+
+# --- IDE / 编辑器配置 ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- 操作系统自动生成的文件 ---
+.DS_Store
+Thumbs.db
+
+# --- 日志与临时文件 ---
+*.log
+*.tmp
+*.bak
+
+# --- Claude 本地配置（含个人权限路径，不应上传）---
+.claude/settings.local.json
+.claude/

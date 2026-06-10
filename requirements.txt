@@ -1,0 +1,17 @@
+# ===========================================
+# 社区AI网格助手 - Python 依赖清单
+# 设计决策：版本下限来自方案B（稳健），中文注释来自方案C
+# ===========================================
+# 安装方法：pip install -r requirements.txt（只需执行一次）
+
+# PyQt6 — 桌面 GUI 界面框架
+PyQt6>=6.5.0
+
+# openpyxl — 读写 Excel 文件（.xlsx）
+openpyxl>=3.1.0
+
+# python-docx — 读写 Word 文件（.docx）
+python-docx>=0.8.11
+
+# openai — OpenAI 官方 SDK（DeepSeek API 兼容 OpenAI 格式）
+openai>=1.0.0

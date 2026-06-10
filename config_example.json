@@ -1,0 +1,6 @@
+{
+    "_说明": "复制此文件为 config.json，把 deepseek_api_key 改成你自己的 Key。config.json 不会被上传到 Git。",
+    "deepseek_api_key": "",
+    "deepseek_base_url": "https://api.deepseek.com",
+    "deepseek_model": "deepseek-chat"
+}
